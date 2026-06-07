@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expowork 2026-I</title>
+  <link rel="stylesheet" href="expowork_styles.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="scroll-bar" id="scrollBar"></div>
+
+<!-- ══ SELECTOR DE CARRERA ══ -->
+<div id="selector">
+  <div class="sel-half sel-half--sistemas" id="btnSistemas">
+    <div class="sel-bg"></div>
+    <div class="sel-icon">💻</div>
+    <div class="sel-label">Ingeniería<br>de Sistemas</div>
+    <div class="sel-sub">Desarrollo de software, redes, bases de datos y más.</div>
+    <button class="sel-btn">Entrar →</button>
+  </div>
+
+  <div class="sel-divider">
+    <div class="sel-divider-line"></div>
+    <div class="sel-divider-o">VS</div>
+    <div class="sel-divider-line"></div>
+  </div>
+
+  <div class="sel-half sel-half--ciber" id="btnCiber">
+    <div class="sel-bg"></div>
+    <div class="sel-icon">🛡️</div>
+    <div class="sel-label">Ingeniería de<br>Ciberseguridad</div>
+    <div class="sel-sub">Seguridad, criptografía, hardening y análisis forense.</div>
+    <button class="sel-btn">Entrar →</button>
+  </div>
+</div>
+
+<!-- ══ PÁGINA PRINCIPAL ══ -->
+<div id="mainPage" style="display:none;">
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      EXPOWORK <span class="nav-logo-pill">2026-I</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#que">¿Qué es?</a></li>
+      <li><a href="#carreras">Carreras</a></li>
+      <li><a href="#criterios">Criterios</a></li>
+      <li><a href="#fechas">Fechas</a></li>
+      <li><a href="#bases">Bases</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="nav-switch" id="switchBtn">Cambiar carrera</button>
+      <button class="nav-cta">Inscríbete gratis</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-bg-circle"></div>
+      <div class="hero-bg-circle"></div>
+      <div class="hero-bg-circle"></div>
+      <div class="hero-bg-grid"></div>
+    </div>
+    <div class="hero-badge" id="heroBadge">💻 Ingeniería de Sistemas</div>
+    <div class="hero-eyebrow">Viernes 10 de Julio · 3:00 – 6:00 p.m.</div>
+    <h1>El talento de<br><em id="heroEm">Ingeniería de Sistemas</em><br>en un solo escenario</h1>
+    <p class="hero-sub" id="heroSub">EXPOWORK 2026-I es el espacio académico donde los mejores proyectos de especialidad de la UCV Campus Los Olivos se presentan ante jurados del sector.</p>
+    <div class="hero-btns">
+      <button class="btn-primary">Inscripción gratuita</button>
+      <button class="btn-ghost">Ver bases oficiales</button>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-hint-line"></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- INFO BAND -->
+  <div class="info-band">
+    <div class="info-item reveal">
+      <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <strong>3er Piso · Ing. Sistemas</strong>
+      <span>Campus Los Olivos · UCV</span>
+    </div>
+    <div class="info-item reveal reveal-delay-1">
+      <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <strong>7 Cursos Participantes</strong>
+      <span>1 proyecto por asignatura</span>
+    </div>
+    <div class="info-item reveal reveal-delay-2">
+      <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+      <strong>Máx. 5 integrantes</strong>
+      <span>por proyecto · gratuito</span>
+    </div>
+  </div>
+
+  <!-- QUÉ ES -->
+  <section id="que">
+    <div class="sec">
+      <div class="sec-label reveal">¿Qué es EXPOWORK?</div>
+      <h2 class="reveal">Aplicación práctica<br>del conocimiento</h2>
+      <p class="lead reveal">Un espacio académico donde los estudiantes demuestran mediante productos concretos el nivel alcanzado en sus áreas de formación profesional.</p>
+      <div class="cards-stack">
+        <div class="card-item reveal">
+          <div class="card-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+          <div class="card-body">
+            <h3>Propósito del evento</h3>
+            <p>Presentar los trabajos más destacados de los cursos de especialidad de Ingeniería de Sistemas e Ingeniería de Ciberseguridad de la UCV, evidenciando capacidades, habilidades y aptitudes desarrolladas a lo largo de la formación profesional.</p>
+          </div>
+          <span class="card-tag">UCV 2026-I</span>
+        </div>
+        <div class="card-item reveal reveal-delay-1">
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <div class="card-body">
+            <h3>Objetivos específicos</h3>
+            <p>Fomentar la excelencia académica mediante competencia sana. Reconocer el desempeño alcanzado. Impulsar el trabajo colaborativo y la investigación formativa. Fortalecer la identidad institucional de ambas escuelas.</p>
+          </div>
+          <span class="card-tag">Competencia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARRERAS -->
+  <section id="carreras" style="background:var(--surface); transition:background 0.6s;">
+    <div class="sec">
+      <div class="sec-label reveal">Carreras participantes</div>
+      <h2 class="reveal">Dos escuelas,<br>un solo evento</h2>
+      <p class="lead reveal">Ambas escuelas profesionales de la UCV Campus Los Olivos participan con sus mejores proyectos de asignatura.</p>
+      <div class="cards-stack">
+        <div class="card-item reveal">
+          <div class="card-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+          <div class="card-body">
+            <h3>Ingeniería de Sistemas</h3>
+            <p>Sistemas de información, desarrollo de software, bases de datos, redes y arquitecturas tecnológicas aplicadas a problemas reales del entorno empresarial.</p>
+          </div>
+          <span class="card-tag">7 cursos</span>
+        </div>
+        <div class="card-item reveal reveal-delay-1">
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="card-body">
+            <h3>Ingeniería de Ciberseguridad</h3>
+            <p>Análisis de vulnerabilidades, seguridad en redes, criptografía aplicada, respuesta ante incidentes y hardening de infraestructuras digitales.</p>
+          </div>
+          <span class="card-tag">Especialidad</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRITERIOS -->
+  <section id="criterios">
+    <div class="sec">
+      <div class="sec-label reveal">Criterios de evaluación</div>
+      <h2 class="reveal">Rúbrica oficial<br>del jurado</h2>
+      <p class="lead reveal">Cada jurado evalúa 5 criterios. La nota final es el promedio de los puntajes de todos los jurados asignados.</p>
+      <div class="crit-list">
+        <div class="crit-row reveal"><div class="crit-n">01</div><div class="crit-info"><h3>Creatividad e Innovación</h3><span>Originalidad y propuesta de valor</span></div><div class="crit-pts">4</div></div>
+        <div class="crit-row reveal reveal-delay-1"><div class="crit-n">02</div><div class="crit-info"><h3>Calidad del Proyecto</h3><span>Rigor técnico y estructura del trabajo</span></div><div class="crit-pts">4</div></div>
+        <div class="crit-row reveal reveal-delay-2"><div class="crit-n">03</div><div class="crit-info"><h3>Beneficio del Proyecto</h3><span>Impacto real y utilidad para el entorno</span></div><div class="crit-pts">4</div></div>
+        <div class="crit-row reveal reveal-delay-3"><div class="crit-n">04</div><div class="crit-info"><h3>Presentación del Proyecto</h3><span>Claridad, dominio y comunicación</span></div><div class="crit-pts">4</div></div>
+        <div class="crit-row reveal"><div class="crit-n">05</div><div class="crit-info"><h3>Aplicabilidad</h3><span>Viabilidad en contextos reales</span></div><div class="crit-pts">4</div></div>
+      </div>
+      <div class="formula-box reveal">
+        <div>
+          <div class="f-label">Nota Final = Promedio de puntajes de todos los jurados</div>
+          <div class="f-note">NotaFinal = Σ Puntaje(i) / n</div>
+        </div>
+        <div class="f-val"><span class="counter-val" data-target="20">0</span> pts</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORÍAS -->
+  <section style="background:var(--surface); transition:background 0.6s;">
+    <div class="sec">
+      <div class="sec-label reveal">Premios por categoría</div>
+      <h2 class="reveal">Competencia<br>por ciclos</h2>
+      <p class="lead reveal">Los proyectos compiten dentro de su categoría según el ciclo académico. Se premia al primer puesto con certificado.</p>
+      <div class="cats-list">
+        <div class="cat-row reveal"><div class="cat-letter">A</div><div class="cat-info"><h3>Categoría A</h3><p>I y II ciclo</p></div><div class="cat-pill">Certificado 1er puesto</div></div>
+        <div class="cat-row reveal reveal-delay-1"><div class="cat-letter">B</div><div class="cat-info"><h3>Categoría B</h3><p>III y IV ciclo</p></div><div class="cat-pill">Certificado 1er puesto</div></div>
+        <div class="cat-row reveal reveal-delay-2"><div class="cat-letter">C</div><div class="cat-info"><h3>Categoría C</h3><p>V y VI ciclo</p></div><div class="cat-pill">Certificado 1er puesto</div></div>
+        <div class="cat-row reveal reveal-delay-3"><div class="cat-letter">D</div><div class="cat-info"><h3>Categoría D</h3><p>VII y VIII ciclo</p></div><div class="cat-pill">Certificado 1er puesto</div></div>
+      </div>
+      <div class="winner-bar reveal">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <p>El ganador general recibe el apoyo de la Escuela Profesional de Ingeniería de Sistemas para participar y representar a la UCV en eventos externos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FECHAS -->
+  <section id="fechas">
+    <div class="sec">
+      <div class="sec-label reveal">Cronograma oficial</div>
+      <h2 class="reveal">Fechas clave</h2>
+      <p class="lead reveal">Todas las actividades previas y el evento presencial siguen este cronograma oficial del EXPOWORK 2026-I.</p>
+      <div class="tl-wrap">
+        <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-date">21 Abril</div><h3>Presentación del plan</h3><p>Presentación del plan al Director Nacional de la escuela.</p></div>
+        <div class="tl-item reveal reveal-delay-1"><div class="tl-dot"></div><div class="tl-date">09 Junio</div><h3>Envío de requisitos</h3><p>Envío de requisitos a docentes por correo electrónico.</p></div>
+        <div class="tl-item reveal reveal-delay-2"><div class="tl-dot"></div><div class="tl-date">26 – 30 Junio</div><h3>Cierre de inscripciones</h3><p>Envío de trabajos al formulario Drive. Cierre de inscripciones el 26 de junio.</p></div>
+        <div class="tl-item reveal reveal-delay-3"><div class="tl-dot"></div><div class="tl-date">01 – 07 Julio</div><h3>Clasificación de proyectos</h3><p>Revisión y clasificación de proyectos inscritos por la comisión organizadora.</p></div>
+        <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-date">10 Julio 🎉</div><h3>Evento presencial</h3><p>3:00 – 6:00 p.m. · 3er Piso, Ing. Sistemas, Campus Los Olivos.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BASES -->
+  <section id="bases" style="background:var(--surface); transition:background 0.6s;">
+    <div class="sec">
+      <div class="sec-label reveal">Bases oficiales</div>
+      <h2 class="reveal">Reglamento<br>de participación</h2>
+      <p class="lead reveal">Extraídas del documento oficial EXPOWORK 2026-I · Campus Los Olivos.</p>
+      <div>
+        <div class="base-item reveal"><div class="base-num">01</div><div class="base-body"><h3>Participantes</h3><p>Solo estudiantes matriculados en el ciclo 2026-I, con ficha de matrícula y carné UCV. Máximo 5 estudiantes por grupo. Vestimenta formal obligatoria.</p></div></div>
+        <div class="base-item reveal reveal-delay-1"><div class="base-num">02</div><div class="base-body"><h3>Inscripciones</h3><p>Hasta el 26 de junio de 2026, gestionadas por el docente. Totalmente gratuita. Solo se acepta el mejor trabajo por asignatura (1 por aula).</p><a class="base-link" href="https://forms.gle/C8BfwSaYEkvayxKj8">forms.gle/C8BfwSaYEkvayxKj8 →</a></div></div>
+        <div class="base-item reveal reveal-delay-2"><div class="base-num">03</div><div class="base-body"><h3>Jurado</h3><p>Profesionales de la especialidad, investigadores o emprendedores afines. 1 integrante del jurado por cada nivel/categoría, con ficha de evaluación individual.</p></div></div>
+        <div class="base-item reveal reveal-delay-3"><div class="base-num">04</div><div class="base-body"><h3>Resolución de conflictos</h3><p>Asuntos no previstos en las bases serán resueltos por la comisión organizadora de la Escuela Profesional de Ingeniería de Sistemas.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <div class="footer-brand">EXPOWORK 2026-I</div>
+      <div class="footer-sub">Escuela Profesional de Ingeniería de Sistemas · UCV Campus Los Olivos</div>
+    </div>
+    <div class="footer-links">
+      <a href="https://forms.gle/C8BfwSaYEkvayxKj8">Inscríbete aquí</a>
+      <a href="#">Bases oficiales</a>
+    </div>
+  </footer>
+
+</div><!-- /mainPage -->
+
+<!-- FAB: cambiar carrera (solo mobile) -->
+<button class="fab-switch" id="fabSwitch">⇄ Cambiar carrera</button>
+
+<script src="expowork.js"></script>
+</body>
+</html>
